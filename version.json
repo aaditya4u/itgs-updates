@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "date": "2026-01-31",
+  "filename": "ITGS_v2.0.0.exe",
+  "downloadUrl": "",
+  "size": "85 MB",
+  "notes": "Initial release - Inventory transfers, GitHub backup, license system",
+  "required": false
+}
